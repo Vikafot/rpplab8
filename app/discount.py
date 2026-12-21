@@ -1,7 +1,7 @@
 """Расчёт итоговой суммы заказа со скидкой."""
 
 DISCOUNT_RATE = 0.05
-DISCOUNT_THRESHOLD = 5000
+DISCOUNT_THRESHOLD = 6000
 
 
 def final_price(amount: int) -> int:
