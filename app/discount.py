@@ -1,5 +1,4 @@
 """Расчёт итоговой суммы заказа со скидкой."""
-import os
 
 DISCOUNT_RATE = 0.05
 DISCOUNT_THRESHOLD = 5000
